@@ -13,28 +13,15 @@
 <body class="locked">
   <section class="gate" id="gate" aria-labelledby="gate-title">
     <div class="grain"></div><div class="gate-art"></div>
-    <div class="gate-stack">
-      <form class="gate-panel" id="access-form">
-        <div class="brand"><span>KILL</span><i>✦</i><b>COOK’EM</b></div>
-        <p class="kicker">CONFIDENTIAL · FEATURE FILM PRESENTATION</p>
-        <h1 id="gate-title">DINNER<br><em>IS SERVED.</em></h1>
-        <p>Enter the private screening room.</p>
-        <label><span>ACCESS PASSWORD</span><input id="access-password" name="access-password" autocomplete="current-password" type="password" placeholder="••••••••" required></label>
-        <button type="submit">Enter presentation <b>↗</b></button>
-        <small id="access-error" hidden>That password is not recognised.</small>
-      </form>
-      <aside class="gate-playtest" aria-label="Public game playtest download">
-        <div class="gate-playtest-top">
-          <span class="gate-live"><i></i> PLAYTEST BUILD AVAILABLE · NO PASSWORD NEEDED</span>
-          <span class="gate-ver">v0.6.0 · WINDOWS PC</span>
-        </div>
-        <p>Testing <strong>Kill Cook’em: Death Casino</strong>? Download the playable build directly—no screening password required.</p>
-        <div class="gate-playtest-actions">
-          <a class="gate-cta-primary" href="play/">Playtest Page &amp; Download <span>↗</span></a>
-          <a class="gate-cta-direct" href="https://github.com/MasterMythic/killcookem/releases/download/v0.6.0/KillCookemDeathCasino-v0.6.0-Windows-x64.zip">Direct ZIP (587 MB) <span>↓</span></a>
-        </div>
-      </aside>
-    </div>
+    <form class="gate-panel" id="access-form">
+      <div class="brand"><span>KILL</span><i>✦</i><b>COOK’EM</b></div>
+      <p class="kicker">CONFIDENTIAL · FEATURE FILM PRESENTATION</p>
+      <h1 id="gate-title">DINNER<br><em>IS SERVED.</em></h1>
+      <p>Enter the private screening room &amp; playtest hub.</p>
+      <label><span>ACCESS PASSWORD</span><input id="access-password" name="access-password" autocomplete="current-password" type="password" placeholder="••••••••" required></label>
+      <button type="submit">Enter presentation <b>↗</b></button>
+      <small id="access-error" hidden>That password is not recognised.</small>
+    </form>
   </section>
 
   <main id="presentation">
@@ -50,7 +37,7 @@
         <p class="kicker animate a0"><i></i> CONFIDENTIAL FEATURE FILM PRESENTATION</p>
         <h1 class="animate a1"><small>THE GALAXY INVADED.</small><strong>DINNER<br><em>IS SERVED.</em></strong></h1>
         <p class="logline animate a2">A swaggering sci-fi action-comedy where a former Navy SEAL turned White House chef discovers the aliens invading Earth are delicious—and eating them may be humanity’s only chance to survive.</p>
-        <div class="hero-actions animate a3"><a href="#film">Discover the film <span>↓</span></a><button class="open-modal">Request screenplay <span>↗</span></button></div>
+        <div class="hero-actions animate a3"><a href="#film">Discover the film <span>↓</span></a><a class="hero-playtest" href="play/">Playtest Build v0.6.0 <span>↗</span></a><button class="open-modal">Request screenplay <span>↗</span></button></div>
       </div>
       <div class="hero-bottom"><div><b>SCI-FI</b><span>ACTION-COMEDY</span></div><div><b>21ZERO</b><span>GAMBLING ADVENTURE</span></div><div><b>HARD ROCK</b><span>ATTITUDE &amp; SOUND</span></div><p>ORIGINAL MOTION PICTURE · CONFIDENTIAL</p></div>
     </section>
